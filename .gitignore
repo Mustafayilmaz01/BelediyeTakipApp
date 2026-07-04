@@ -1,0 +1,27 @@
+# Java / Maven
+target/
+*.class
+*.jar
+
+# Private key — asla commit'leme!
+**/privateKey.pem
+
+# Environment
+.env
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
